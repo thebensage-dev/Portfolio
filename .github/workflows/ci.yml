@@ -176,6 +176,7 @@ jobs:
       APP_ENV_USER_DIRECTORY_URL: https://users.${{ vars.DOMAIN }}
       APP_ENV_API_URL: https://api.${{ vars.DOMAIN }}
       APP_ENV_STORYBOOK_URL: https://ui.${{ vars.DOMAIN }}
+      APP_ENV_SHOP_URL: https://shopify.${{ vars.DOMAIN }}
       # Every page's content: the CMS (Payload), read over its public REST API.
       APP_ENV_CMS_URL: https://cms.${{ vars.DOMAIN }}
       # Draft preview from the CMS's Preview button (the same derived value as the CMS's).

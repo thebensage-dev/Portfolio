@@ -29,18 +29,19 @@ npm run build
 
 Settings are optional locally (copy `.env.example` to `.env.local`), and all are read per request, so one image works on any domain:
 
-| Env var                 | What it's for                                                                           | When unset              |
-| ----------------------- | --------------------------------------------------------------------------------------- | ----------------------- |
-| `SITE_URL`              | This site's address: link previews, `robots.txt`, the sitemap.                          | Relative URLs           |
-| `CMS_URL`               | Where the server reads the CMS.                                                         | `http://localhost:3003` |
-| `CMS_PUBLIC_URL`        | The CMS's address in the browser, when `CMS_URL` is internal (Docker): images, preview. | `CMS_URL`               |
-| `PREVIEW_SECRET`        | Shared with the CMS: shows drafts while previewing.                                     | No preview              |
-| `USER_DIRECTORY_URL`    | The User Directory project's link.                                                      | `http://localhost:3000` |
-| `API_URL`               | The API project's link, and where `/api-reference` reads the OpenAPI document.          | `http://localhost:3002` |
-| `API_INTERNAL_URL`      | The server's address for that document, when `API_URL` isn't reachable (Docker).        | `API_URL`               |
-| `STORYBOOK_URL`         | The Shared UI project's link.                                                           | `http://localhost:6006` |
-| `STATUS_URL`            | The footer's Live status link (Grafana's public dashboard).                             | No link                 |
-| `OIDC_*`, `AUTH_SECRET` | Sign-in through authentik (see `.env.example`); without them the site is signed out.    | Signed out              |
+| Env var                 | What it's for                                                                           | When unset                      |
+| ----------------------- | --------------------------------------------------------------------------------------- | ------------------------------- |
+| `SITE_URL`              | This site's address: link previews, `robots.txt`, the sitemap.                          | Relative URLs                   |
+| `CMS_URL`               | Where the server reads the CMS.                                                         | `http://localhost:3003`         |
+| `CMS_PUBLIC_URL`        | The CMS's address in the browser, when `CMS_URL` is internal (Docker): images, preview. | `CMS_URL`                       |
+| `PREVIEW_SECRET`        | Shared with the CMS: shows drafts while previewing.                                     | No preview                      |
+| `USER_DIRECTORY_URL`    | The User Directory project's link.                                                      | `http://localhost:3000`         |
+| `API_URL`               | The API project's link, and where `/api-reference` reads the OpenAPI document.          | `http://localhost:3002`         |
+| `API_INTERNAL_URL`      | The server's address for that document, when `API_URL` isn't reachable (Docker).        | `API_URL`                       |
+| `STORYBOOK_URL`         | The Shared UI project's link.                                                           | `http://localhost:6006`         |
+| `SHOP_URL`              | The Shop project's link.                                                                | `http://shopify.localhost:8080` |
+| `STATUS_URL`            | The footer's Live status link (Grafana's public dashboard).                             | No link                         |
+| `OIDC_*`, `AUTH_SECRET` | Sign-in through authentik (see `.env.example`); without them the site is signed out.    | Signed out                      |
 
 The whole platform, this site included, runs from `../Infrastructure/local/compose.yaml` (this site at http://localhost:8080).
 
