@@ -238,7 +238,7 @@
       "inSitemap": true,
       "breadcrumbs": [
         {
-          "id": "6b0a0af66fc5e3000125b1e7",
+          "id": "6b0a1d392374b900010f1b0d",
           "doc": 1,
           "url": "/",
           "label": "Home"
@@ -249,8 +249,8 @@
         "title": null,
         "description": null
       },
-      "updatedAt": "2026-11-28T01:42:47.533Z",
-      "createdAt": "2026-11-27T22:57:58.775Z",
+      "updatedAt": "2026-11-28T00:15:57.835Z",
+      "createdAt": "2026-11-28T00:15:53.344Z",
       "_status": "published"
     },
     {
@@ -384,7 +384,7 @@
       "inSitemap": true,
       "breadcrumbs": [
         {
-          "id": "6b0a0af86fc5e3000125b1f4",
+          "id": "6b0a1d3b2374b900010f1b1a",
           "doc": 10,
           "url": "/api-reference",
           "label": "API reference"
@@ -395,8 +395,8 @@
         "title": "API reference",
         "description": "Browse the API, the general-use .NET API the User Directory runs on: every endpoint, parameter, response and schema, generated from the OpenAPI document the live API serves."
       },
-      "updatedAt": "2026-11-28T01:42:47.714Z",
-      "createdAt": "2026-11-27T22:58:00.087Z",
+      "updatedAt": "2026-11-28T00:16:03.932Z",
+      "createdAt": "2026-11-28T00:15:55.968Z",
       "_status": "published"
     },
     {
@@ -475,7 +475,7 @@
               "page": null
             },
             {
-              "id": "6b1a7d70c570af00014b023d",
+              "id": "6b1afe50d950890001dde574",
               "host": "shopify.",
               "name": "Shop",
               "detail": "Headless Shopify",
@@ -962,7 +962,7 @@
       "inSitemap": true,
       "breadcrumbs": [
         {
-          "id": "6b0a0af76fc5e3000125b1e9",
+          "id": "6b0a1d3a2374b900010f1b0f",
           "doc": 3,
           "url": "/platform",
           "label": "Platform"
@@ -973,8 +973,8 @@
         "title": "How the platform works",
         "description": "The self-hosted platform behind every project: one VPS, Coolify, approval-gated CI/CD, single sign-on, a CMS, monitoring, logs and email, all set up as code."
       },
-      "updatedAt": "2026-12-10T10:22:40.195Z",
-      "createdAt": "2026-11-27T22:57:59.146Z",
+      "updatedAt": "2026-12-10T19:32:32.828Z",
+      "createdAt": "2026-11-28T00:15:54.060Z",
       "_status": "published"
     },
     {
@@ -1073,7 +1073,7 @@
                   "children": [
                     {
                       "mode": "normal",
-                      "text": "Each site is a record: an id its front end reads it by, a subdomain, and what every page shares (the header links, the footer, the sign-in labels and the cookie notice). Adding a site means adding a record and a small front end that reads it.",
+                      "text": "Each site's own record holds what every page shares: the header links, the footer, the sign-in labels and the cookie notice.",
                       "type": "text",
                       "style": "",
                       "detail": 0,
@@ -1159,13 +1159,13 @@
         {
           "id": "6b0a1d412374b900010f1b9a",
           "title": "Built from blocks",
-          "intro": "A page is a list of blocks, top to bottom. One shared package draws every block, so any site can use any of them and a new page needs no code.",
+          "intro": "A page is a list of blocks, top to bottom. Each block is a component the site already knows how to draw, so a new page needs no code.",
           "anchor": "blocks",
           "blockName": null,
           "columns": [
             {
               "id": "6b0a1d412374b900010f1b97",
-              "heading": "Shared by every site",
+              "heading": "General blocks",
               "body": {
                 "root": {
                   "type": "root",
@@ -1181,7 +1181,7 @@
                       "children": [
                         {
                           "mode": "normal",
-                          "text": "Page tops, text and images, cards and timelines, the homepage hero, the project cards, the platform map, the stack and the API reference, drawn the same way wherever they're used.",
+                          "text": "Text, images, image and text, columns and buttons, for putting a new page together.",
                           "type": "text",
                           "style": "",
                           "detail": 0,
@@ -1200,7 +1200,7 @@
             },
             {
               "id": "6b0a1d412374b900010f1b98",
-              "heading": "Apps as blocks",
+              "heading": "Site sections",
               "body": {
                 "root": {
                   "type": "root",
@@ -1216,7 +1216,7 @@
                       "children": [
                         {
                           "mode": "normal",
-                          "text": "The User Directory's search and profiles are blocks too. They read and change users through the API, so only a site with that app offers them.",
+                          "text": "The homepage hero, the project cards, the platform map, the stack, the flows and the API reference: the sections that make up this site.",
                           "type": "text",
                           "style": "",
                           "detail": 0,
@@ -1251,7 +1251,7 @@
                       "children": [
                         {
                           "mode": "normal",
-                          "text": "A new kind of section is one block in the CMS and one component in the shared package. Once it's released, every site has it in the block picker.",
+                          "text": "A new kind of section is one block in the CMS and one component in the site. Once it's released, it's in the block picker with the rest.",
                           "type": "text",
                           "style": "",
                           "detail": 0,
@@ -1501,13 +1501,13 @@
       "inSitemap": true,
       "breadcrumbs": [
         {
-          "id": "6b0a0af76fc5e3000125b1ec",
+          "id": "6b0a1d3a2374b900010f1b12",
           "doc": 3,
           "url": "/platform",
           "label": "Platform"
         },
         {
-          "id": "6b0a0af76fc5e3000125b1ed",
+          "id": "6b0a1d3a2374b900010f1b13",
           "doc": 6,
           "url": "/platform/cms",
           "label": "The CMS"
@@ -1518,8 +1518,8 @@
         "title": "The CMS",
         "description": "How the sites' content lives in a self-hosted Payload CMS: pages built from blocks, Live Preview, drafts and read-only access on request."
       },
-      "updatedAt": "2026-12-10T10:22:40.579Z",
-      "createdAt": "2026-11-27T22:57:59.481Z",
+      "updatedAt": "2026-12-10T19:32:33.600Z",
+      "createdAt": "2026-11-28T00:15:54.738Z",
       "_status": "published"
     },
     {
@@ -1742,13 +1742,13 @@
       "inSitemap": true,
       "breadcrumbs": [
         {
-          "id": "6b0a0af76fc5e3000125b1f0",
+          "id": "6b0a1d3b2374b900010f1b16",
           "doc": 3,
           "url": "/platform",
           "label": "Platform"
         },
         {
-          "id": "6b0a0af76fc5e3000125b1f1",
+          "id": "6b0a1d3b2374b900010f1b17",
           "doc": 8,
           "url": "/platform/email",
           "label": "Email"
@@ -1759,8 +1759,8 @@
         "title": "Email",
         "description": "How the platform sends and receives email: SMTP2GO on a verified domain for access requests, approvals and alerts, and Cloudflare forwarding for the public addresses."
       },
-      "updatedAt": "2026-12-10T10:22:41.004Z",
-      "createdAt": "2026-11-27T22:57:59.792Z",
+      "updatedAt": "2026-12-10T19:32:34.531Z",
+      "createdAt": "2026-11-28T00:15:55.338Z",
       "_status": "published"
     },
     {
@@ -1923,13 +1923,13 @@
       "inSitemap": true,
       "breadcrumbs": [
         {
-          "id": "6b0a0af76fc5e3000125b1f2",
+          "id": "6b0a1d3b2374b900010f1b18",
           "doc": 3,
           "url": "/platform",
           "label": "Platform"
         },
         {
-          "id": "6b0a0af76fc5e3000125b1f3",
+          "id": "6b0a1d3b2374b900010f1b19",
           "doc": 9,
           "url": "/platform/how-i-work",
           "label": "How I work"
@@ -1940,8 +1940,8 @@
         "title": "How I work",
         "description": "How I take a change from idea to production: clear outcomes, written house rules in every repo, real verification before anything ships, and every review, commit and deploy approved by me."
       },
-      "updatedAt": "2026-12-10T10:22:41.214Z",
-      "createdAt": "2026-11-27T22:57:59.947Z",
+      "updatedAt": "2026-12-10T19:32:35.002Z",
+      "createdAt": "2026-11-28T00:15:55.679Z",
       "_status": "published"
     },
     {
@@ -2187,13 +2187,13 @@
       "inSitemap": true,
       "breadcrumbs": [
         {
-          "id": "6b0a0af76fc5e3000125b1ee",
+          "id": "6b0a1d3b2374b900010f1b14",
           "doc": 3,
           "url": "/platform",
           "label": "Platform"
         },
         {
-          "id": "6b0a0af76fc5e3000125b1ef",
+          "id": "6b0a1d3b2374b900010f1b15",
           "doc": 7,
           "url": "/platform/sign-in",
           "label": "Sign-in and access"
@@ -2204,8 +2204,8 @@
         "title": "Sign-in and access",
         "description": "How sign-in works across the sites: single sign-on and single sign-out through my own authentik, a request-access page approved app by app, and an email at every step."
       },
-      "updatedAt": "2026-12-10T10:22:40.793Z",
-      "createdAt": "2026-11-27T22:57:59.638Z",
+      "updatedAt": "2026-12-10T19:32:34.073Z",
+      "createdAt": "2026-11-28T00:15:55.030Z",
       "_status": "published"
     },
     {
@@ -2214,7 +2214,7 @@
       "title": "Privacy notice",
       "layout": [
         {
-          "id": "6b1aa375c570af00014b0245",
+          "id": "6b1afe54d950890001dde576",
           "updatedLabel": "Last updated",
           "updated": "2026-12-10T12:00:00.000Z",
           "heading": null,
@@ -2223,7 +2223,7 @@
           "blockType": "legalHeader"
         },
         {
-          "id": "6b1aa375c570af00014b0246",
+          "id": "6b1afe54d950890001dde577",
           "heading": "Data collected",
           "anchor": null,
           "body": {
@@ -2469,7 +2469,7 @@
           "blockType": "textSection"
         },
         {
-          "id": "6b1aa375c570af00014b0247",
+          "id": "6b1afe54d950890001dde578",
           "heading": "Cookies",
           "anchor": "cookies",
           "body": {
@@ -2939,7 +2939,7 @@
           "blockType": "textSection"
         },
         {
-          "id": "6b1aa375c570af00014b0248",
+          "id": "6b1afe54d950890001dde579",
           "heading": "Service providers",
           "anchor": null,
           "body": {
@@ -3161,7 +3161,7 @@
           "blockType": "textSection"
         },
         {
-          "id": "6b1aa375c570af00014b0249",
+          "id": "6b1afe54d950890001dde57a",
           "heading": "Your rights",
           "anchor": null,
           "body": {
@@ -3251,7 +3251,7 @@
           "blockType": "textSection"
         },
         {
-          "id": "6b1aa375c570af00014b024a",
+          "id": "6b1afe54d950890001dde57b",
           "heading": "Changes",
           "anchor": null,
           "body": {
@@ -3299,7 +3299,7 @@
       "inSitemap": true,
       "breadcrumbs": [
         {
-          "id": "6b0a0af86fc5e3000125b1f5",
+          "id": "6b0a1d3c2374b900010f1b1b",
           "doc": 11,
           "url": "/privacy",
           "label": "Privacy"
@@ -3310,8 +3310,8 @@
         "title": "Privacy notice",
         "description": "How TheBensage's sites collect and use personal data, and your rights."
       },
-      "updatedAt": "2026-12-10T13:04:53.215Z",
-      "createdAt": "2026-11-27T22:58:00.186Z",
+      "updatedAt": "2026-12-10T19:32:36.392Z",
+      "createdAt": "2026-11-28T00:15:56.173Z",
       "_status": "published"
     },
     {
@@ -3381,7 +3381,7 @@
       "inSitemap": true,
       "breadcrumbs": [
         {
-          "id": "6b0a0af76fc5e3000125b1ea",
+          "id": "6b0a1d3a2374b900010f1b10",
           "doc": 4,
           "url": "/projects",
           "label": "Projects"
@@ -3392,8 +3392,8 @@
         "title": null,
         "description": "Live projects by TheBensage: a user directory, the API behind it, a shared design system, a self-hosted CMS and a Shopify storefront, all open source."
       },
-      "updatedAt": "2026-12-10T10:22:41.410Z",
-      "createdAt": "2026-11-27T22:57:59.254Z",
+      "updatedAt": "2026-12-10T19:32:35.470Z",
+      "createdAt": "2026-11-28T00:15:54.291Z",
       "_status": "published"
     },
     {
@@ -3608,7 +3608,7 @@
                       "children": [
                         {
                           "mode": "normal",
-                          "text": "The pieces the CMS's blocks are drawn with, from rich text to images. A second package, the CMS client, turns each block into these components, so every site shows a block the same way. One icon list feeds the CMS's picker and every site.",
+                          "text": "The pieces the CMS's blocks are drawn with, from rich text to images, and one icon list that the CMS's picker and both sites share.",
                           "type": "text",
                           "style": "",
                           "detail": 0,
@@ -3711,121 +3711,6 @@
           "blockType": "imageText"
         },
         {
-          "id": "6b0a9484d270610001fea096",
-          "title": "How a change gets made",
-          "intro": "Every change takes the same road: tried on my laptop first, in the local stack that runs every site, the CMS and sign-in in Docker, then out through an approved deploy.",
-          "anchor": "workflow",
-          "blockName": null,
-          "columns": [
-            {
-              "id": "6b0a9484d270610001fea093",
-              "heading": "Words and pages",
-              "body": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Edited in the CMS, never in code. I try a change in the local CMS, make it in the live one, check it in Live Preview and publish. No deploy needed.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": "ltr",
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": "ltr"
-                }
-              }
-            },
-            {
-              "id": "6b0a9484d270610001fea094",
-              "heading": "Components and blocks",
-              "body": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "A component goes into this library with its stories and tests; a new block gets its fields in the CMS and its component in the CMS client. A version bump releases each, and the sites take the update.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": "ltr",
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": "ltr"
-                }
-              }
-            },
-            {
-              "id": "6b0a9484d270610001fea095",
-              "heading": "A new site",
-              "body": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "A site record in the CMS (an id and a subdomain) and a small Next.js front end that reads it with the shared packages, deployed as its own app. It starts with every block, sign-in and the palette.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": "ltr",
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": "ltr"
-                }
-              }
-            }
-          ],
-          "blockType": "columns"
-        },
-        {
           "id": "6b0a1d412374b900010f1b91",
           "eyebrow": "Releases",
           "heading": "Released like any other package",
@@ -3876,7 +3761,7 @@
       "inSitemap": true,
       "breadcrumbs": [
         {
-          "id": "6b0a0af76fc5e3000125b1eb",
+          "id": "6b0a1d3a2374b900010f1b11",
           "doc": 5,
           "url": "/shared-ui",
           "label": "Shared UI"
@@ -3887,26 +3772,26 @@
         "title": "Shared UI",
         "description": "The design system behind the sites: React components, Tailwind styles and one role-based colour palette, published as a package and documented in Storybook."
       },
-      "updatedAt": "2026-11-28T08:44:52.589Z",
-      "createdAt": "2026-11-27T22:57:59.361Z",
+      "updatedAt": "2026-11-28T00:16:01.132Z",
+      "createdAt": "2026-11-28T00:15:54.491Z",
       "_status": "published"
     },
     {
-      "id": 17,
+      "id": 16,
       "site": 1,
       "title": "A shop on my own front end",
       "layout": [
         {
-          "id": "6b1a7d6fc570af00014b022f",
+          "id": "6b1afe4fd950890001dde562",
           "eyebrow": "Headless Shopify",
           "heading": null,
-          "intro": "The shop is one more site on the platform, with Shopify behind it. My front end draws every page, product and the cart with the same shared components as the other sites; Shopify keeps the catalogue, the cart, the checkout and the orders. It's a development store in test mode, so nothing is ever charged.",
+          "intro": "A storefront on the platform with Shopify behind it. My Next.js front end draws every page, from the CMS and the shared components; Shopify keeps the catalogue, the cart, the checkout and the orders. It's a development store in test mode, so nothing is ever charged.",
           "breadcrumbs": true,
           "breadcrumbsLabel": "Breadcrumb",
           "blockName": null,
           "actions": [
             {
-              "id": "6b1a7d6fc570af00014b022d",
+              "id": "6b1afe4fd950890001dde560",
               "label": "Open the shop",
               "style": "primary",
               "size": "default",
@@ -3925,7 +3810,7 @@
               }
             },
             {
-              "id": "6b1a7d6fc570af00014b022e",
+              "id": "6b1afe4fd950890001dde561",
               "label": "The Shop on GitHub",
               "style": "secondary",
               "size": "default",
@@ -3947,157 +3832,11 @@
           "blockType": "pageHeader"
         },
         {
-          "id": "6b1a7d6fc570af00014b0233",
-          "title": "Who does what",
-          "intro": "A headless shop splits the work in two. The split is deliberate: the site is mine, and Shopify keeps the parts it does best and that are riskiest to build myself.",
-          "anchor": "split",
-          "blockName": null,
-          "columns": [
-            {
-              "id": "6b1a7d6fc570af00014b0230",
-              "heading": "My front end",
-              "body": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Next.js Server Components read products and collections from a Shopify development store through the Storefront API. The token stays on the server, and every setting is read per request, so one image runs on any domain.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": "ltr",
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": "ltr"
-                }
-              }
-            },
-            {
-              "id": "6b1a7d6fc570af00014b0231",
-              "heading": "Shopify's side",
-              "body": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "The catalogue, the cart, the checkout and the orders. Payments, tax and order emails are exactly what I'd rather not rebuild, so they stay with Shopify.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": "ltr",
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": "ltr"
-                }
-              }
-            },
-            {
-              "id": "6b1a7d6fc570af00014b0232",
-              "heading": "The same as every site",
-              "body": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "The shared UI, the same layout as this site, a Docker image checked in CI and deployed by Coolify once I approve it, with Grafana watching its health check.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": "ltr",
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": "ltr"
-                }
-              }
-            }
-          ],
-          "blockType": "columns"
-        },
-        {
-          "id": "6b1a7d6fc570af00014b0237",
-          "anchor": "cart",
-          "title": "From product to checkout",
-          "intro": null,
-          "columns": "3",
-          "tagsLabel": null,
-          "blockName": null,
-          "items": [
-            {
-              "id": "6b1a7d6fc570af00014b0234",
-              "icon": "Search",
-              "title": "Browse",
-              "description": "Collections, search and product pages with each variant's options, rendered on the server from the Storefront API with no caching, so prices and stock are always current.",
-              "tags": []
-            },
-            {
-              "id": "6b1a7d6fc570af00014b0235",
-              "icon": "Inbox",
-              "title": "A real Shopify cart",
-              "description": "The cart lives in Shopify; only its id is kept, in an httpOnly cookie. Server Actions add, change and remove lines, so no Shopify token ever reaches the browser.",
-              "tags": []
-            },
-            {
-              "id": "6b1a7d6fc570af00014b0236",
-              "icon": "LockKeyhole",
-              "title": "Shopify's checkout",
-              "description": "Checkout is Shopify's own hosted page, so card details never touch my servers. It runs in test mode with Shopify's Bogus gateway: card number 1 places a test order.",
-              "tags": []
-            }
-          ],
-          "blockType": "cardGrid"
-        },
-        {
-          "id": "6b1a7d6fc570af00014b0238",
-          "eyebrow": "Branding",
-          "heading": "Shopify's pages, in my palette",
+          "id": "6b1afe4fd950890001dde563",
+          "image": 6,
+          "imageSide": "right",
+          "eyebrow": "Who does what",
+          "heading": "My front end, Shopify's commerce",
           "body": {
             "root": {
               "type": "root",
@@ -4113,25 +3852,7 @@
                   "children": [
                     {
                       "mode": "normal",
-                      "text": "The checkout carries this site's palette, logo and IBM Plex Sans. One script sets them through the Admin API (",
-                      "type": "text",
-                      "style": "",
-                      "detail": 0,
-                      "format": 0,
-                      "version": 1
-                    },
-                    {
-                      "mode": "normal",
-                      "text": "npm run brand",
-                      "type": "text",
-                      "style": "",
-                      "detail": 0,
-                      "format": 16,
-                      "version": 1
-                    },
-                    {
-                      "mode": "normal",
-                      "text": "), so the branding lives in the repo instead of being clicked together in Shopify's admin.",
+                      "text": "Everything a visitor sees is mine: a Next.js site on its own subdomain, with the same shared components, layout and palette as every other site here. Server Components read products and collections through the Storefront API, and the token never leaves the server.",
                       "type": "text",
                       "style": "",
                       "detail": 0,
@@ -4151,7 +3872,7 @@
                   "children": [
                     {
                       "mode": "normal",
-                      "text": "The store's own pages aren't used at all. A tiny Liquid bridge theme sends anyone who lands on them back to the site, so there's only ever one storefront.",
+                      "text": "Shopify keeps the catalogue, carts, checkout, orders and payments. That split is deliberate: payments, tax and order emails are the riskiest parts to build, and they're what Shopify does best.",
                       "type": "text",
                       "style": "",
                       "detail": 0,
@@ -4167,21 +3888,240 @@
               "direction": "ltr"
             }
           },
-          "anchor": "branding",
+          "anchor": "split",
           "blockName": null,
           "actions": [],
-          "blockType": "content"
+          "blockType": "imageText"
         },
         {
-          "id": "6b1a7d6fc570af00014b023c",
+          "id": "6b1afe4fd950890001dde56c",
+          "anchor": "visit",
+          "title": "A visit, from browsing to a test order",
+          "blockName": null,
+          "rows": [
+            {
+              "id": "6b1afe4fd950890001dde567",
+              "label": "On my site",
+              "steps": [
+                {
+                  "id": "6b1afe4fd950890001dde564",
+                  "icon": "Search",
+                  "title": "Browse",
+                  "detail": "Rendered on the server"
+                },
+                {
+                  "id": "6b1afe4fd950890001dde565",
+                  "icon": "Inbox",
+                  "title": "Add to cart",
+                  "detail": "A Server Action calls Shopify"
+                },
+                {
+                  "id": "6b1afe4fd950890001dde566",
+                  "icon": "LockKeyhole",
+                  "title": "Cart id",
+                  "detail": "In an httpOnly cookie"
+                }
+              ]
+            },
+            {
+              "id": "6b1afe4fd950890001dde56b",
+              "label": "On Shopify",
+              "steps": [
+                {
+                  "id": "6b1afe4fd950890001dde568",
+                  "icon": "ShieldCheck",
+                  "title": "Checkout",
+                  "detail": "Shopify's page, in my brand"
+                },
+                {
+                  "id": "6b1afe4fd950890001dde569",
+                  "icon": "UserCheck",
+                  "title": "Guest only",
+                  "detail": "No sign-in to set up"
+                },
+                {
+                  "id": "6b1afe4fd950890001dde56a",
+                  "icon": "ListChecks",
+                  "title": "Test order",
+                  "detail": "Paid with test card 1"
+                }
+              ]
+            }
+          ],
+          "blockType": "flows"
+        },
+        {
+          "id": "6b1afe4fd950890001dde56d",
+          "image": 7,
+          "imageSide": "left",
+          "eyebrow": "Products and variants",
+          "heading": "Every colour, with its own photo",
+          "body": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The sample catalogue has 16 products and 41 variants. Each colour has its own photo: picking a colour shows its photo, and picking a photo selects its colour, so the price and stock always match what's on screen.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The Storefront API's types are generated from Shopify's schema by Shopify's codegen (",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "@shopify/api-codegen-preset",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 16,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "). CI fails when they're out of date, so a query asking for a field that doesn't exist won't build.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": "ltr"
+            }
+          },
+          "anchor": "products",
+          "blockName": null,
+          "actions": [],
+          "blockType": "imageText"
+        },
+        {
+          "id": "6b1afe4fd950890001dde56f",
+          "image": 8,
+          "imageSide": "right",
+          "eyebrow": "Content in the CMS",
+          "heading": "Pages and words from the CMS",
+          "body": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The shop's pages live in the same CMS as this site, like the User Directory's, each one built from blocks. The Shop blocks draw products, collections, search and the cart from Shopify, and any other block, from text to cards, can go between them.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Every word on the shop, from the demo banner to the cart's messages, is edited there too, so a new page or a reworded button needs no deploy.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": "ltr",
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": "ltr"
+            }
+          },
+          "anchor": "cms",
+          "blockName": null,
+          "actions": [
+            {
+              "id": "6b1afe4fd950890001dde56e",
+              "label": "How the CMS works",
+              "style": "secondary",
+              "size": "default",
+              "icon": null,
+              "iconPosition": "end",
+              "link": {
+                "type": "page",
+                "newTab": null,
+                "page": 6,
+                "url": null,
+                "project": null,
+                "projectTarget": "default",
+                "requestApp": null,
+                "anchor": null,
+                "download": null
+              }
+            }
+          ],
+          "blockType": "imageText"
+        },
+        {
+          "id": "6b1afe4fd950890001dde573",
           "title": "Set up from the repo",
-          "intro": null,
+          "intro": "Nothing about the store is clicked together in Shopify's admin.",
           "anchor": "as-code",
           "blockName": null,
           "columns": [
             {
-              "id": "6b1a7d6fc570af00014b0239",
-              "heading": "A sample catalogue",
+              "id": "6b1afe4fd950890001dde570",
+              "heading": "Catalogue and app",
               "body": {
                 "root": {
                   "type": "root",
@@ -4197,7 +4137,7 @@
                       "children": [
                         {
                           "mode": "normal",
-                          "text": "Sixteen products in five collections, with their photos, are kept in the repo and loaded into the store by an Admin API script (",
+                          "text": "The products, collections and photos are kept in the repo and loaded by an Admin API script (",
                           "type": "text",
                           "style": "",
                           "detail": 0,
@@ -4215,7 +4155,7 @@
                         },
                         {
                           "mode": "normal",
-                          "text": "). Changing a product means changing that file.",
+                          "text": "). The app that issues the Storefront token is defined there too, and deployed with Shopify CLI.",
                           "type": "text",
                           "style": "",
                           "detail": 0,
@@ -4233,8 +4173,8 @@
               }
             },
             {
-              "id": "6b1a7d6fc570af00014b023a",
-              "heading": "Shopify CLI",
+              "id": "6b1afe4fd950890001dde571",
+              "heading": "Checkout and theme",
               "body": {
                 "root": {
                   "type": "root",
@@ -4250,7 +4190,25 @@
                       "children": [
                         {
                           "mode": "normal",
-                          "text": "The app that issues the Storefront token is defined in the repo and deployed with Shopify CLI, so its permissions are reviewed like the code.",
+                          "text": "One script brands Shopify's checkout with this site's palette, logo and IBM Plex Sans (",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        },
+                        {
+                          "mode": "normal",
+                          "text": "npm run brand",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 16,
+                          "version": 1
+                        },
+                        {
+                          "mode": "normal",
+                          "text": "). A tiny Liquid bridge theme sends anyone who lands on the store's own pages back to the site.",
                           "type": "text",
                           "style": "",
                           "detail": 0,
@@ -4268,8 +4226,8 @@
               }
             },
             {
-              "id": "6b1a7d6fc570af00014b023b",
-              "heading": "Watched like the rest",
+              "id": "6b1afe4fd950890001dde572",
+              "heading": "Shipped and watched",
               "body": {
                 "root": {
                   "type": "root",
@@ -4285,7 +4243,7 @@
                       "children": [
                         {
                           "mode": "normal",
-                          "text": "Grafana checks the shop's ",
+                          "text": "A Docker image checked in CI and deployed by Coolify once I approve it, like every site here. Grafana checks the shop's ",
                           "type": "text",
                           "style": "",
                           "detail": 0,
@@ -4303,7 +4261,7 @@
                         },
                         {
                           "mode": "normal",
-                          "text": ", which asks Shopify too, so an outage on either side raises the same alert as any other site.",
+                          "text": ", which asks Shopify too, so an outage on either side raises an alert.",
                           "type": "text",
                           "style": "",
                           "detail": 0,
@@ -4327,15 +4285,15 @@
       "navLabel": "Shop",
       "icon": "Split",
       "cardLabel": null,
-      "summary": "A headless Shopify storefront: my own Next.js site for the catalogue and the cart, with Shopify's checkout behind it, branded to match.",
+      "summary": "A headless Shopify storefront: my own Next.js site, with pages from the CMS, for the catalogue and the cart, and Shopify's checkout behind it, branded to match.",
       "path": "/shop",
       "width": "wide",
       "backdrop": "none",
       "inSitemap": true,
       "breadcrumbs": [
         {
-          "id": "6b1a7d6fc570af00014b022c",
-          "doc": 17,
+          "id": "6b1afe4ed950890001dde55f",
+          "doc": 16,
           "url": "/shop",
           "label": "Shop"
         }
@@ -4343,10 +4301,10 @@
       "parent": null,
       "meta": {
         "title": "Shop",
-        "description": "A headless Shopify storefront: Next.js reads products through the Storefront API, keeps a Shopify cart with Server Actions and hands off to Shopify's checkout, branded to match."
+        "description": "A headless Shopify storefront: Next.js pages from the CMS, products from the Storefront API, a Shopify cart kept by Server Actions, and Shopify's checkout, branded to match."
       },
-      "updatedAt": "2026-12-10T10:22:39.794Z",
-      "createdAt": "2026-12-10T10:22:39.242Z",
+      "updatedAt": "2026-12-10T19:32:32.013Z",
+      "createdAt": "2026-12-10T19:32:30.771Z",
       "_status": "published"
     },
     {
@@ -4611,7 +4569,7 @@
       "inSitemap": true,
       "breadcrumbs": [
         {
-          "id": "6b0a0af76fc5e3000125b1e8",
+          "id": "6b0a1d392374b900010f1b0e",
           "doc": 2,
           "url": "/skills",
           "label": "Skills"
@@ -4622,12 +4580,12 @@
         "title": "Skills",
         "description": "How I work in a team: over five years in Agile teams, working with design and QA, testing in CI/CD, code review and mentoring."
       },
-      "updatedAt": "2026-11-28T01:42:49.461Z",
-      "createdAt": "2026-11-27T22:57:59.019Z",
+      "updatedAt": "2026-11-28T00:15:58.258Z",
+      "createdAt": "2026-11-28T00:15:53.805Z",
       "_status": "published"
     },
     {
-      "id": 16,
+      "id": 12,
       "site": 1,
       "title": "Terms of use",
       "layout": [
@@ -4929,8 +4887,8 @@
       "inSitemap": true,
       "breadcrumbs": [
         {
-          "id": "6b0a318dc3fcf6000107903b",
-          "doc": 16,
+          "id": "6b0a1d3c2374b900010f1b1c",
+          "doc": 12,
           "url": "/terms",
           "label": "Terms"
         }
@@ -4940,8 +4898,8 @@
         "title": "Terms of use",
         "description": "Terms for using TheBensage's sites."
       },
-      "updatedAt": "2026-11-28T01:42:49.656Z",
-      "createdAt": "2026-11-28T01:42:37.993Z",
+      "updatedAt": "2026-11-28T00:16:04.580Z",
+      "createdAt": "2026-11-28T00:15:56.372Z",
       "_status": "published"
     }
   ],
@@ -4962,8 +4920,8 @@
       "cta": null,
       "source": "https://github.com/thebensage-dev/UserDirectory",
       "page": null,
-      "updatedAt": "2026-11-28T01:42:47.119Z",
-      "createdAt": "2026-11-27T22:58:00.750Z"
+      "updatedAt": "2026-11-28T00:15:57.329Z",
+      "createdAt": "2026-11-28T00:15:57.329Z"
     },
     {
       "id": 2,
@@ -4981,8 +4939,8 @@
       "cta": "Browse the API",
       "source": "https://github.com/thebensage-dev/Api",
       "page": 10,
-      "updatedAt": "2026-11-28T01:42:47.160Z",
-      "createdAt": "2026-11-27T22:58:00.778Z"
+      "updatedAt": "2026-11-28T00:15:57.384Z",
+      "createdAt": "2026-11-28T00:15:57.384Z"
     },
     {
       "id": 3,
@@ -5000,8 +4958,8 @@
       "cta": "See the design system",
       "source": "https://github.com/thebensage-dev/SharedUI",
       "page": 5,
-      "updatedAt": "2026-11-28T01:42:47.197Z",
-      "createdAt": "2026-11-27T22:58:00.825Z"
+      "updatedAt": "2026-11-28T00:15:57.482Z",
+      "createdAt": "2026-11-28T00:15:57.481Z"
     },
     {
       "id": 4,
@@ -5019,14 +4977,14 @@
       "cta": "See how it works",
       "source": "https://github.com/thebensage-dev/Cms",
       "page": 6,
-      "updatedAt": "2026-11-28T01:42:47.236Z",
-      "createdAt": "2026-11-27T22:58:00.873Z"
+      "updatedAt": "2026-11-28T00:15:57.584Z",
+      "createdAt": "2026-11-28T00:15:57.584Z"
     },
     {
       "id": 5,
       "_order": "a4",
       "title": "Shop",
-      "description": "A headless Shopify storefront on its own subdomain. Server Components read the catalogue through the Storefront API, Server Actions keep a Shopify cart, and checkout is Shopify's own, branded to match the sites and in test mode.",
+      "description": "A headless Shopify storefront whose pages and words come from the CMS. Server Components read the catalogue through the Storefront API, Server Actions keep a Shopify cart, and checkout is Shopify's own, branded to match and in test mode.",
       "tags": [
         "Next.js 16",
         "Shopify Storefront API",
@@ -5037,9 +4995,9 @@
       "fallbackUrl": "http://shopify.localhost:8080",
       "cta": "Open the shop",
       "source": "https://github.com/thebensage-dev/Shop",
-      "page": 17,
-      "updatedAt": "2026-12-10T10:22:39.600Z",
-      "createdAt": "2026-12-10T10:22:39.600Z"
+      "page": 16,
+      "updatedAt": "2026-12-10T19:32:31.661Z",
+      "createdAt": "2026-12-10T19:32:31.660Z"
     }
   ],
   "settings": {
@@ -5237,7 +5195,7 @@
               }
             },
             {
-              "id": "6b1a7d71c570af00014b023e",
+              "id": "6b1afe53d950890001dde575",
               "label": "Shop",
               "icon": null,
               "link": {
@@ -5454,7 +5412,7 @@
           "link": {
             "type": "page",
             "newTab": null,
-            "page": 16,
+            "page": 12,
             "url": null,
             "project": null,
             "projectTarget": "default",
@@ -5575,6 +5533,39 @@
         "retry": "Try again"
       }
     },
+    "shop": {
+      "banner": {
+        "text": "Demo store: checkout runs in Shopify's test mode, so no real orders or payments."
+      },
+      "header": {
+        "cartCount": "Cart ({count})"
+      },
+      "sort": {
+        "label": "Sort by",
+        "menu": "Sort products",
+        "featured": "Featured",
+        "newest": "Newest",
+        "priceAsc": "Price: low to high",
+        "priceDesc": "Price: high to low",
+        "title": "A to Z"
+      },
+      "price": {
+        "from": "From",
+        "was": "Was",
+        "soldOut": "Sold out"
+      },
+      "cartMessages": {
+        "added": "Added to your cart.",
+        "pickOption": "Pick an option first.",
+        "failed": "Something went wrong. Please try again."
+      },
+      "errorPage": {
+        "eyebrow": "Something went wrong",
+        "title": "The shop can't load right now",
+        "body": "We couldn't reach the store. Please try again in a moment.",
+        "retry": "Try again"
+      }
+    },
     "preview": {
       "label": "You're previewing unpublished changes.",
       "exit": "Back to the published site"
@@ -5585,17 +5576,56 @@
       "back": "Back home",
       "body": null
     },
-    "updatedAt": "2026-12-10T10:22:41.648Z",
-    "createdAt": "2026-11-27T22:57:58.683Z",
-    "address": "http://localhost:8080"
+    "updatedAt": "2026-12-10T19:32:35.943Z",
+    "createdAt": "2026-11-28T00:15:53.190Z",
+    "address": "https://thebensage.com"
   },
   "media": [
     {
+      "id": 8,
+      "alt": "The Apparel collection in the Shop's dark theme: breadcrumbs, the sort menu and four product cards, one of them a hoodie on sale at £58, down from £68.",
+      "updatedAt": "2026-12-10T19:32:30.218Z",
+      "createdAt": "2026-12-10T19:32:30.218Z",
+      "url": "https://cms.thebensage.com/api/media/file/shop-collection.webp",
+      "thumbnailURL": null,
+      "filename": "shop-collection.webp",
+      "mimeType": "image/webp",
+      "filesize": 42756,
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "id": 7,
+      "alt": "The Knitted Beanie's page in the Shop: a large photo of the mustard beanie with thumbnails for its three colours, the Colour buttons with Mustard picked, a quantity box, Add to cart and the description.",
+      "updatedAt": "2026-12-10T19:32:30.061Z",
+      "createdAt": "2026-12-10T19:32:30.061Z",
+      "url": "https://cms.thebensage.com/api/media/file/shop-product.webp",
+      "thumbnailURL": null,
+      "filename": "shop-product.webp",
+      "mimeType": "image/webp",
+      "filesize": 61772,
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "id": 6,
+      "alt": "The Shop's homepage: the demo-store banner, the header with Products, Collections, Search and Cart, and the headline “Everyday goods, checked out on Shopify.” above two buttons.",
+      "updatedAt": "2026-12-10T19:32:29.825Z",
+      "createdAt": "2026-12-10T19:32:29.824Z",
+      "url": "https://cms.thebensage.com/api/media/file/shop-home.webp",
+      "thumbnailURL": null,
+      "filename": "shop-home.webp",
+      "mimeType": "image/webp",
+      "filesize": 44784,
+      "width": 1440,
+      "height": 900
+    },
+    {
       "id": 5,
       "alt": "Storybook's colour palette: each role, such as background, surface and primary, with its light and dark value and what it's for.",
-      "updatedAt": "2026-11-27T22:57:58.673Z",
-      "createdAt": "2026-11-27T22:57:58.673Z",
-      "url": "http://cms.localhost:8080/api/media/file/storybook-colours.webp",
+      "updatedAt": "2026-11-28T00:15:53.174Z",
+      "createdAt": "2026-11-28T00:15:53.174Z",
+      "url": "https://cms.thebensage.com/api/media/file/storybook-colours.webp",
       "thumbnailURL": null,
       "filename": "storybook-colours.webp",
       "mimeType": "image/webp",
@@ -5606,9 +5636,9 @@
     {
       "id": 4,
       "alt": "Storybook's page for the PageIntro component: the component list on the left, a live example and the table of its props.",
-      "updatedAt": "2026-11-27T22:57:58.666Z",
-      "createdAt": "2026-11-27T22:57:58.666Z",
-      "url": "http://cms.localhost:8080/api/media/file/storybook-component.webp",
+      "updatedAt": "2026-11-28T00:15:53.167Z",
+      "createdAt": "2026-11-28T00:15:53.167Z",
+      "url": "https://cms.thebensage.com/api/media/file/storybook-component.webp",
       "thumbnailURL": null,
       "filename": "storybook-component.webp",
       "mimeType": "image/webp",
@@ -5619,9 +5649,9 @@
     {
       "id": 3,
       "alt": "The Portfolio site's settings in the CMS, with tabs for general details, header, footer, interface wording, preview and the page-not-found message.",
-      "updatedAt": "2026-11-27T22:57:58.659Z",
-      "createdAt": "2026-11-27T22:57:58.659Z",
-      "url": "http://cms.localhost:8080/api/media/file/cms-site-settings.webp",
+      "updatedAt": "2026-11-28T00:15:53.159Z",
+      "createdAt": "2026-11-28T00:15:53.159Z",
+      "url": "https://cms.thebensage.com/api/media/file/cms-site-settings.webp",
       "thumbnailURL": null,
       "filename": "cms-site-settings.webp",
       "mimeType": "image/webp",
@@ -5632,9 +5662,9 @@
     {
       "id": 2,
       "alt": "Editing the CMS page in the CMS: its blocks listed on the left, and the page itself on the right in Live Preview.",
-      "updatedAt": "2026-11-27T22:57:58.653Z",
-      "createdAt": "2026-11-27T22:57:58.653Z",
-      "url": "http://cms.localhost:8080/api/media/file/cms-live-preview.webp",
+      "updatedAt": "2026-11-28T00:15:53.151Z",
+      "createdAt": "2026-11-28T00:15:53.151Z",
+      "url": "https://cms.thebensage.com/api/media/file/cms-live-preview.webp",
       "thumbnailURL": null,
       "filename": "cms-live-preview.webp",
       "mimeType": "image/webp",
@@ -5645,9 +5675,9 @@
     {
       "id": 1,
       "alt": "The CMS dashboard: the Portfolio and User Directory sites, each with its list of pages and a link to its settings.",
-      "updatedAt": "2026-11-27T22:57:58.644Z",
-      "createdAt": "2026-11-27T22:57:58.644Z",
-      "url": "http://cms.localhost:8080/api/media/file/cms-dashboard.webp",
+      "updatedAt": "2026-11-28T00:15:53.141Z",
+      "createdAt": "2026-11-28T00:15:53.141Z",
+      "url": "https://cms.thebensage.com/api/media/file/cms-dashboard.webp",
       "thumbnailURL": null,
       "filename": "cms-dashboard.webp",
       "mimeType": "image/webp",
